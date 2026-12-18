@@ -26,7 +26,9 @@ Open **[the latest release](../../releases/latest)** and, under **Assets**, clic
 3. Under **Database**, choose **Shared database**.
 4. Paste the connection string the manager gave you. It contains the database password,
    with no square brackets around it.
-5. Click **Save and restart checks**. The string is stored encrypted on this PC only.
+5. Under **Settings password**, choose a password of at least 10 characters and type it twice.
+   Keep it with the manager: it is needed to open Settings on this PC again.
+6. Click **Save and restart checks**. The connection string is stored encrypted on this PC only.
 
 > If you skip this step the PC uses its own separate practice database with made-up data,
 > not the venue's real tables, bills and bookings.
@@ -46,4 +48,6 @@ version. The controller won't open until the update is installed, so every PC st
 | **Something went wrong** when opening | Open **Settings** and paste the connection string again: it may have a typo or the brackets left in. |
 | Sample tables or logins like `manager` / `staff` | The PC is on its own practice database: do step 3. |
 | The installer was blocked | Use **More info → Run anyway** (step 2). |
+| **Settings are locked** and nobody knows the password | Uninstall the app, delete the file `%APPDATA%\The Towers Controller\settings.json`, reinstall and do step 3 again. |
+| **Too many wrong passwords** | Wait the time shown (1 minute for Settings, 5 minutes for a sign-in), then try again. |
 | Need to remove it | Windows **Settings → Apps → Installed apps → The Towers Controller → Uninstall**. |
